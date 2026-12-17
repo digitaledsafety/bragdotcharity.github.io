@@ -1,0 +1,3 @@
+artex-24718 control proof for brag.charity
+owner=brettfxio token via relay Clients table
+proves GitHub admin can publish content to brag.charity via Pages source branch master
